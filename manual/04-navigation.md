@@ -36,7 +36,7 @@ Omarchy's default layout is called dwindle. It keeps all the windows you open on
 
 But you can also choose to turn a workspace into the scrolling layout where windows are lined up side-by-side, beyond the visible edge of the display. Or you can make it floating, where windows overlap freely and you place them yourself.
 
-Pressing `Super + L` turns a single workspace floating, pressing it again turns it scrolling, and a third press returns it to dwindle. `Super + Alt + L` goes through them the other way. A window that floats anyway — one you popped out with `Super + T`, or an app that always opens floating — keeps floating when the workspace goes back to tiling. The top bar marks the workspace you're on with its layout: a square for dwindle, a triangle for floating, and a circle for scrolling. Clicking that mark cycles the layout too, and so does the display key on laptops that have one.
+Pressing `Super + L` again turns the workspace floating, where windows overlap freely and you place them yourself. The enabled layout cycle determines the next layout, and `Super + Alt + L` goes through it in reverse. Returning to Tiling or Scrolling tiles every managed window on the workspace, including dialogs and pinned windows. The top bar marks the workspace you're on with its layout: a square for dwindle, a circle for scrolling, and a triangle for floating. Clicking that mark cycles the layout too, and so does the display key on laptops that have one.
 
  ![navigation-scrolling-layout](images/navigation-scrolling-layout.webp)
 
