@@ -36,7 +36,11 @@ Il layout predefinito di Omarchy si chiama dwindle. Mantiene tutte le finestre c
 
 Ma puoi anche scegliere di trasformare un workspace nel layout scrolling, dove le finestre sono allineate affiancate, oltre il bordo visibile dello schermo. Oppure puoi renderlo floating, dove le finestre si sovrappongono liberamente e le posizioni tu stesso.
 
+<<<<<<< HEAD
 Premere di nuovo `Super + L` rende lo spazio di lavoro flottante, in cui le finestre si sovrappongono liberamente e puoi posizionarle. Il ciclo dei layout abilitati determina il layout successivo; `Super + Alt + L` percorre il ciclo al contrario. Tornando ad Affiancamento o Scorrimento, tutte le finestre gestite dello spazio di lavoro vengono disposte nel layout, comprese quelle di dialogo e quelle fissate. La barra superiore contrassegna lo spazio di lavoro su cui ti trovi con il suo layout: un quadrato per dwindle, un cerchio per lo scorrimento e un triangolo per flottante. Anche facendo clic su quel contrassegno si scorre il layout, e lo fa anche il tasto display sui portatili che ne hanno uno.
+=======
+Premere di nuovo `Super + L` rende lo spazio di lavoro flottante, in cui le finestre si sovrappongono liberamente e le posizioni tu stesso, e una terza pressione lo riporta a dwindle. `Super + Alt + L` li scorre nell'altro verso. Una finestra che è comunque flottante — una che hai estratto con `Super + T`, o un'app che si apre sempre flottante — resta flottante quando lo spazio di lavoro torna al tiling. La barra superiore contrassegna lo spazio di lavoro su cui ti trovi con il suo layout: un quadrato per dwindle, un cerchio per lo scorrimento e un triangolo per flottante. Anche facendo clic su quel contrassegno si scorre il layout, e lo fa anche il tasto display sui portatili che ne hanno uno.
+>>>>>>> ac0c3ec38 (Align the navigation tutorial with workspace tiling)
 
  ![navigation-scrolling-layout](images/navigation-scrolling-layout.webp)
 
