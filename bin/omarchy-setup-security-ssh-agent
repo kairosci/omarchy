@@ -18,7 +18,7 @@ printf '%s\n' 'export SSH_AUTH_SOCK="$XDG_RUNTIME_DIR/gcr/ssh"' >"$session_env_f
 
 # Retire the old manager-start-only setting. Existing user managers do not
 # reread environment.d on an autologin relogin.
-rm -f "$systemd_env_file"
+rm -f "$HOME/.config/environment.d/90-gcr-ssh-agent.conf" "$systemd_env_file"
 
 echo ""
 echo "SSH agent has been enabled. Log out and back in to make it available everywhere."
